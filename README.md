@@ -10,7 +10,7 @@ I'm working toward an AI engineering role in healthcare, combining my background
 
 - **[Clinical Tabular AI Agent](https://github.com/Sina-Khajehzadeh/clinical-tabular-ai-demo)** – a research prototype combining language models, LangGraph and TabPFN for clinical data analysis and prediction. [Try the public synthetic-data demo](https://clinical-tabular-ai-demo.streamlit.app/).
 - **[MSc thesis](https://github.com/Sina-Khajehzadeh/Thesis)** – benchmarking machine learning and tabular foundation models for glucose prediction after insulin administration in ICU patients, with a focus on discrimination, calibration and runtime.
-- **[Tabular foundation model](https://github.com/Sina-Khajehzadeh/TabPFN)** – a PyTorch implementation exploring transformer-based learning on tabular data and efficient inference.
+- **[Tabular model benchmark](https://github.com/Sina-Khajehzadeh/TabPFN)** – comparing TabPFN, XGBoost and logistic regression using group-aware data splits and repeated model evaluation.
 
 ## What I'm working on
 
